@@ -1,0 +1,316 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    padding:30px;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b,#334155);
+
+    color:#fff;
+}
+
+/* ==========================
+      CONTAINER
+========================== */
+
+.container{
+
+    width:100%;
+    max-width:1200px;
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(420px,1fr));
+
+    gap:30px;
+}
+
+/* ==========================
+      CARD
+========================== */
+
+.clock-card,
+.stopwatch-card{
+
+    background:rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border:1px solid rgba(255,255,255,.15);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    box-shadow:0 15px 40px rgba(0,0,0,.3);
+
+    transition:.4s;
+}
+
+.clock-card:hover,
+.stopwatch-card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 20px 50px rgba(0,255,255,.2);
+
+}
+
+/* ==========================
+      HEADINGS
+========================== */
+
+h1{
+
+    margin-bottom:25px;
+
+    font-size:2rem;
+
+    color:#38bdf8;
+}
+
+h2{
+
+    margin-top:30px;
+
+    margin-bottom:15px;
+
+    color:#38bdf8;
+}
+
+/* ==========================
+      DIGITAL CLOCK
+========================== */
+
+#clock{
+
+    font-size:3.8rem;
+
+    font-weight:700;
+
+    letter-spacing:3px;
+
+    color:#ffffff;
+
+    text-shadow:0 0 20px cyan;
+
+    margin-bottom:10px;
+}
+
+#ampm{
+
+    font-size:1.4rem;
+
+    color:#00ffff;
+
+    margin-bottom:15px;
+}
+
+#date{
+
+    font-size:1.1rem;
+
+    color:#cbd5e1;
+}
+
+/* ==========================
+      STOPWATCH
+========================== */
+
+#display{
+
+    font-size:2.7rem;
+
+    font-weight:bold;
+
+    margin:25px 0;
+
+    color:white;
+
+    text-shadow:0 0 20px cyan;
+}
+
+/* ==========================
+      BUTTONS
+========================== */
+
+.buttons{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:15px;
+
+    margin-top:20px;
+}
+
+button{
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    color:white;
+
+    transition:.3s;
+
+    background:linear-gradient(135deg,#00c6ff,#0072ff);
+}
+
+button:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 8px 20px rgba(0,198,255,.5);
+
+}
+
+/* ==========================
+      LAP SECTION
+========================== */
+
+.lap-section{
+
+    margin-top:30px;
+
+    text-align:left;
+}
+
+#laps{
+
+    list-style:none;
+
+    max-height:250px;
+
+    overflow-y:auto;
+
+    padding-right:8px;
+}
+
+#laps li{
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    border-radius:10px;
+
+    background:rgba(255,255,255,.08);
+
+    border-left:5px solid #38bdf8;
+
+    transition:.3s;
+}
+
+#laps li:hover{
+
+    background:rgba(255,255,255,.15);
+}
+
+/* ==========================
+      SCROLLBAR
+========================== */
+
+#laps::-webkit-scrollbar{
+
+    width:8px;
+}
+
+#laps::-webkit-scrollbar-thumb{
+
+    background:#38bdf8;
+
+    border-radius:10px;
+}
+
+/* ==========================
+      ANIMATION
+========================== */
+
+.clock-card,
+.stopwatch-card{
+
+    animation:fadeIn 1s ease;
+}
+
+@keyframes fadeIn{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/* ==========================
+      RESPONSIVE
+========================== */
+
+@media(max-width:900px){
+
+    .container{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+
+@media(max-width:500px){
+
+    #clock{
+
+        font-size:2.5rem;
+
+    }
+
+    #display{
+
+        font-size:2rem;
+
+    }
+
+    .buttons{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

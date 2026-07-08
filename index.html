@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Digital Clock & Stopwatch</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Google Font -->
+
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+</head>
+
+<body>
+
+<div class="container">
+
+    <!-- ==========================
+         DIGITAL CLOCK
+    =========================== -->
+
+    <div class="clock-card">
+
+        <h1>
+            <i class="fa-solid fa-clock"></i>
+            Digital Clock
+        </h1>
+
+        <div id="clock">
+
+            00:00:00
+
+        </div>
+
+        <div id="ampm">
+
+            AM
+
+        </div>
+
+        <div id="date">
+
+            Monday, 01 January 2026
+
+        </div>
+
+    </div>
+
+    <!-- ==========================
+         STOPWATCH
+    =========================== -->
+
+    <div class="stopwatch-card">
+
+        <h1>
+
+            <i class="fa-solid fa-stopwatch"></i>
+
+            Stopwatch
+
+        </h1>
+
+        <div id="display">
+
+            00 : 00 : 00 : 000
+
+        </div>
+
+        <div class="buttons">
+
+            <button id="startBtn">
+
+                <i class="fa-solid fa-play"></i>
+
+                Start
+
+            </button>
+
+            <button id="pauseBtn">
+
+                <i class="fa-solid fa-pause"></i>
+
+                Pause
+
+            </button>
+
+            <button id="resetBtn">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                Reset
+
+            </button>
+
+            <button id="lapBtn">
+
+                <i class="fa-solid fa-flag"></i>
+
+                Lap
+
+            </button>
+
+        </div>
+
+        <!-- ======================
+             LAPS
+        ======================= -->
+
+        <div class="lap-section">
+
+            <h2>
+
+                <i class="fa-solid fa-list"></i>
+
+                Lap Records
+
+            </h2>
+
+            <ul id="laps">
+
+            </ul>
+
+        </div>
+
+    </div>
+
+</div>
+
+<!-- JavaScript -->
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
